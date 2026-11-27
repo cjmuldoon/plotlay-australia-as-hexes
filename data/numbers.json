@@ -1,0 +1,179 @@
+{
+ "grid": {
+  "size_km": 50,
+  "cells": 3761,
+  "land_km2": 7701597,
+  "words": "Each hexagon 50 km across (2,165 km²)"
+ },
+ "people": {
+  "in_grid": 27531491,
+  "erp_2025_mainland_tas": 27608641,
+  "sa2s": 2450
+ },
+ "totals_strip": [
+  {
+   "label": "people",
+   "text": "27.5M",
+   "value": 27531491.187200047
+  },
+  {
+   "label": "km² of land",
+   "text": "7.7M",
+   "value": 7701596.554900018
+  },
+  {
+   "label": "employee income (SA2 medians)",
+   "text": "$63k",
+   "value": 62962.31203109943
+  },
+  {
+   "label": "hexagons",
+   "text": "3,761",
+   "value": 3761
+  }
+ ],
+ "cells_holding_90pct_of_people": 116,
+ "share_of_cells_pct": 3.1,
+ "land_of_those_km2": 190183,
+ "land_of_those_pct": 2.5,
+ "cells_under_1_per_km2": 3259,
+ "cells_under_1_pct": 86.7,
+ "median_density_per_km2": 0.0349,
+ "range_example": {
+  "range": [
+   23,
+   73
+  ],
+  "cells": 47,
+  "people": 2694043,
+  "words": "Showing only 23 /km² to 73 /km²"
+ },
+ "busiest_cell": {
+  "key": "H41_-15",
+  "people": 4355130,
+  "per_km2": 2308.53,
+  "lat": -33.861,
+  "lng": 151.029
+ },
+ "land_cover": {
+  "year": 2025,
+  "step": 0.02,
+  "pieces": 126,
+  "classes": {
+   "Forest": 565,
+   "Grassland": 1682,
+   "Farmland": 262,
+   "Water": 11,
+   "Wetland and mangrove": 2,
+   "Bare and sparse ground": 1195,
+   "Scrub and sparse trees": 13,
+   "Open woodland": 26,
+   "Built up": 3
+  },
+  "source": "DEA Land Cover, level 4 (Geoscience Australia)",
+  "attribution": "© Commonwealth of Australia (Geoscience Australia), DEA Land Cover (Landsat) Collection 3, CC BY 4.0"
+ },
+ "capitals": [
+  {
+   "code": "1GSYD",
+   "name": "Greater Sydney",
+   "persons": 5638830,
+   "text": "5.6M"
+  },
+  {
+   "code": "2GMEL",
+   "name": "Greater Melbourne",
+   "persons": 5435590,
+   "text": "5.4M"
+  },
+  {
+   "code": "3GBRI",
+   "name": "Greater Brisbane",
+   "persons": 2833524,
+   "text": "2.8M"
+  },
+  {
+   "code": "5GPER",
+   "name": "Greater Perth",
+   "persons": 2452765,
+   "text": "2.5M"
+  },
+  {
+   "code": "4GADE",
+   "name": "Greater Adelaide",
+   "persons": 1491015,
+   "text": "1.5M"
+  },
+  {
+   "code": "8ACTE",
+   "name": "Canberra",
+   "persons": 484630,
+   "text": "485k"
+  },
+  {
+   "code": "6GHOB",
+   "name": "Greater Hobart",
+   "persons": 255250,
+   "text": "255k"
+  },
+  {
+   "code": "7GDAR",
+   "name": "Greater Darwin",
+   "persons": 159284,
+   "text": "159k"
+  }
+ ],
+ "heat": {
+  "site": "Surface car parks of the Mount Druitt shopping centre (OpenStreetMap ways 581264835 and 266274064)",
+  "car_park_m2": 55916,
+  "share_to_trees": 0.5,
+  "grid_cells": 248,
+  "change": {
+   "mean": -0.99,
+   "most": -2.83
+  },
+  "where_changed_fully": {
+   "estimate": -3,
+   "low": -3.4,
+   "high": -2.7
+  },
+  "words": "Indicative surface heat down by up to 2.8 °C in 20 hexagons (-1 °C on average there). Where a whole block changed, the model gives -3 °C (95% interval of its coefficients -3.4 to -2.7 °C).",
+  "note": "Indicative surface heat: °C against a block of grass and gardens, from the published coefficients of CSIRO (Meyers et al. 2020), Darwin (tree cover -0.023 °C and bare ground, roads and paths +0.038 °C per percentage point). It shows the direction and rough size of a change in daytime land surface temperature linked to land cover. It is not air temperature, not a measurement and not a forecast.",
+  "source": "Meyers J, Langston A, Devereux D and Lin B (2020) Mapping land surface temperatures and heat-health vulnerability in Darwin. CSIRO, Australia. Table 4.",
+  "limits": [
+   "Land surface temperature, not air temperature or how hot it feels.",
+   "Fitted to differences between Darwin neighbourhoods in the dry season, not measured before and after a change, so it shows association, not a promise of cooling.",
+   "Grass, gardens, roofs and water were not in the published model and count as no change; the shade of trees over a car park, irrigation and materials are not modelled.",
+   "Mesh Block scale (a few hectares): a single tree or a narrow strip is below what it can say.",
+   "Another city, season or time of day would give other numbers."
+  ],
+  "osm_covers": 2175,
+  "osm_by": {
+   "paved": 62,
+   "grass": 42,
+   "roof": 2060,
+   "trees": 11
+  }
+ },
+ "terrain_style": {
+  "layer": "dl_mwzhx2wxl14f9",
+  "by": "field:cover",
+  "palette": "custom",
+  "custom": {
+   "type": "cat",
+   "colours": [
+    "#e6c9a2",
+    "#857a74",
+    "#e3c46e",
+    "#4e6b3c",
+    "#d3cc92",
+    "#7c9152",
+    "#a9a66a",
+    "#8db1c8",
+    "#79a593"
+   ]
+  },
+  "opacity": 0.92,
+  "labels": "none"
+ }
+}

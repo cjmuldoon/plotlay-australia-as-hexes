@@ -1,0 +1,44 @@
+Australia as hexagons
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+This repository contains code, data we made from the sources below, and visuals.
+
+CODE
+  The notebook and the scripts are licensed under the MIT licence (LICENSE).
+
+DATA: data/australia/ and data/numbers.json
+  Made from ABS and Geoscience Australia data, licensed under Creative Commons Attribution 4.0 International
+  (LICENSE-DATA). Please credit: "Australia as hexagons: Plotlay (getplotlay.com). Based on ABS data (Estimated
+  Resident Population 2025, Data by Region, ASGS Edition 3) and Geoscience Australia's DEA Land Cover, CC BY 4.0."
+
+DATA: data/mount-druitt/
+  Made from OpenStreetMap, which is under the Open Database Licence, so data/mount-druitt/ is licensed under the Open
+  Database Licence 1.0 (LICENSE-DATA-ODbL): if you publicly use a database made from it, offer that database under
+  the ODbL too. Please credit: "Plotlay (getplotlay.com), from (c) OpenStreetMap contributors".
+
+VISUALS (visuals/)
+  Screenshots of the project in Plotlay, licensed under Creative Commons Attribution 4.0 International. They show ABS
+  and Geoscience Australia data (CC BY 4.0) and OpenStreetMap data ((c) OpenStreetMap contributors, ODbL 1.0); base
+  map tiles Protomaps.
+
+UPSTREAM SOURCES AND CHANGES
+  Australian Bureau of Statistics, CC BY 4.0, https://www.abs.gov.au/website-privacy-copyright-and-disclaimer
+    Based on ABS data: Regional population, Estimated Resident Population by SA2 and above (ASGS Edition 3), 2025, and
+    by Greater Capital City Statistical Area. Based on ABS data: Data by Region, 2011-2025 (ASGS Edition 3), median
+    employee income and employee income earners, 2023. ASGS Edition 3 (2021) SA2 and state and territory boundaries.
+    Read from Plotlay's public data library (plotlay-data, data/v1/au/abs-erp and abs-income; boundaries/v1/au/asgs3).
+    Changes: the boundaries simplified; SA2 values shared out by area into 50 km hexagons, people per km² of land and
+    an income-earner weighted average of SA2 medians worked out.
+  Geoscience Australia, (c) Commonwealth of Australia, CC BY 4.0
+    DEA Land Cover (Landsat) Collection 3, level 4, calendar year 2025, from https://ows.dea.ga.gov.au/ (WCS) at 0.02
+    degrees. Changes: level 4 codes grouped into nine classes; the class covering most of each hexagon and the share
+    of each class worked out. The raster itself is not copied here.
+  OpenStreetMap: (c) OpenStreetMap contributors, Open Database Licence 1.0, https://www.openstreetmap.org/copyright
+    Car parks, parks, woods, water and buildings around Mount Druitt from the Overpass API on 28 November 2026.
+    Changes: each way given a cover (paved, grass, trees, water, roof); half of the shopping centre's two surface car
+    parks (ways 581264835 and 266274064) changed to trees as a design option.
+  Heat coefficients: Meyers J, Langston A, Devereux D and Lin B (2020) Mapping land surface temperatures and
+    heat-health vulnerability in Darwin. CSIRO, Australia. Table 4 (cited figures only).
+
+The heat layer is indicative: a published association between land cover and daytime land surface temperature in
+Darwin, applied elsewhere. It is not air temperature, not a measurement and not a forecast.
